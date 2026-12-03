@@ -19,7 +19,7 @@
         >
             <label>Payment Methods</label>
             <tab>siteation</tab>
-            <resource>Magento_Config::payment</resource>
+            <resource>Siteation_StoreInfoPayments::config</resource>
             <group
                 id="payment"
                 translate="label"
