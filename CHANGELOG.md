@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [Unreleased]: https://github.com/Siteation/magento2-storeinfo-payments/compare/2.2.0...main
 
+### Added
+
+- An ACL resource `Siteation_StoreInfoPayments::config` ("Store Payment Methods", under Stores > Settings > Configuration) now guards the Payment Methods config section on the Siteation tab, which used core's `Magento_Config::payment` before.
+  Admin roles that don't have full access need this resource granted to keep seeing the section.
+
 ## [2.2.0] - 2026-09-12
 
 [2.2.0]: https://github.com/Siteation/magento2-storeinfo-payments/compare/2.1.0...2.2.0
