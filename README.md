@@ -134,6 +134,11 @@ You can disable this feature through the admin option found in **Stores → Conf
 > [Stripe] is also supported trough the [Adobe Marketplace](https://commercemarketplace.adobe.com/stripe-stripe-payments.html)
 
 > [!NOTE]
+> [Adyen] is supported as well. Its credit card method shows the card types enabled in the Adyen config
+> (Visa, Mastercard, American Express, Maestro, any other type as creditcard), bundled into one creditcard icon by default.
+> Adyen Bancontact shows as bancontact, the other Adyen methods (iDeal, PayPal, Klarna, ...) are matched by name.
+
+> [!NOTE]
 > Any payment option with `gift` or `cadeau` in its name will also be shown as the `giftcard`
 
 > [!IMPORTANT]
@@ -148,4 +153,5 @@ You can disable this feature through the admin option found in **Stores → Conf
 [MultiSafePay]: https://github.com/MultiSafepay/magento2
 [Buckaroo]: https://github.com/buckaroo-it/Magento2
 [PayOne]: https://github.com/PAYONE-GmbH/magento-2
+[Adyen]: https://github.com/Adyen/adyen-magento2
 [Stripe]: https://commercemarketplace.adobe.com/stripe-stripe-payments.html

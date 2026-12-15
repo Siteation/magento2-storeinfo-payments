@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - An ACL resource `Siteation_StoreInfoPayments::config` ("Store Payment Methods", under Stores > Settings > Configuration) now guards the Payment Methods config section on the Siteation tab, which used core's `Magento_Config::payment` before.
   Admin roles that don't have full access need this resource granted to keep seeing the section.
+- Support for Adyen: its credit card method shows an icon per card type enabled in the Adyen config
+  (or the bundled creditcard icon), and Adyen Bancontact shows the bancontact icon.
 
 ## [2.2.0] - 2026-09-12
 
