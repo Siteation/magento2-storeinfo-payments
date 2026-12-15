@@ -25,7 +25,6 @@ class StorePayments implements ArgumentInterface
         'MC' => 'adyen_mastercard',
         'AE' => 'adyen_americanexpress',
         'MI' => 'adyen_maestro',
-        'SM' => 'adyen_maestro',
         'BCMC' => 'adyen_bcmc',
     ];
 
