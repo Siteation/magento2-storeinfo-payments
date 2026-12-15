@@ -15,6 +15,19 @@ use Magento\Store\Model\ScopeInterface;
 
 class StorePayments implements ArgumentInterface
 {
+    /**
+     * Adyen credit card type codes mapped to a method code,
+     * so they run through the same filter logic as the other payment modules.
+     * Card types without their own icon fall back to the creditcard icon.
+     */
+    private const ADYEN_CC_TYPES = [
+        'VI' => 'adyen_visa',
+        'MC' => 'adyen_mastercard',
+        'AE' => 'adyen_americanexpress',
+        'MI' => 'adyen_maestro',
+        'BCMC' => 'adyen_bcmc',
+    ];
+
     protected ScopeConfigInterface $scopeConfig;
     protected Config $paymentModelConfig;
 
@@ -104,6 +117,30 @@ class StorePayments implements ArgumentInterface
         return $methods;
     }
 
+    /**
+     * Adyen offers all credit cards as one method (adyen_cc),
+     * expand it to the card types enabled in the Adyen config.
+     */
+    private function expandAdyenCreditCards(array $codes): array
+    {
+        $index = array_search('adyen_cc', $codes, true);
+
+        if ($index === false) {
+            return $codes;
+        }
+
+        $types = $this->scopeConfig->getValue('payment/adyen_cc/cctypes', ScopeInterface::SCOPE_STORE);
+        $cards = [];
+
+        foreach ($types ? explode(',', $types) : [] as $type) {
+            $cards[] = self::ADYEN_CC_TYPES[$type] ?? 'adyen_creditcards';
+        }
+
+        array_splice($codes, $index, 1, $cards ?: ['adyen_creditcards']);
+
+        return array_values(array_unique($codes));
+    }
+
     private function filterPaymentMethods($method, $bundle_creditcards = true, $display_ideal_wero = true): string
     {
         if (
@@ -133,7 +170,10 @@ class StorePayments implements ArgumentInterface
             return "ideal";
         }
 
-        if (str_contains($method, "_mrcash")) {
+        if (
+            str_contains($method, "_mrcash") ||
+            str_contains($method, "_bcmc")
+        ) {
             return "bancontact";
         }
 
@@ -200,7 +240,7 @@ class StorePayments implements ArgumentInterface
         $display_ideal_wero = $this->displayIdealWero();
 
         $filters = $this->selectedPaymentMethods();
-        $codes = $this->getActivePaymentCodes();
+        $codes = $this->expandAdyenCreditCards($this->getActivePaymentCodes());
         $methods = array();
 
         foreach ($codes as $code) {

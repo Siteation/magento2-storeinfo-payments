@@ -91,47 +91,51 @@ You can disable this feature through the admin option found in **Stores → Conf
 
 ## Supported Payment options as Icon
 
-|                              | [Mollie] | [PayNL] | [MultiSafePay] | [Buckaroo] | [PayOne] |
-| ---------------------------- | :------: | :-----: | :------------: | :--------: | :------: |
-| afterpay / riverty           |          |    ✓    |       ✓        |     ✓      |          |
-| alipay                       |          |    ✓    |       ✓        |     ✓      |    ✓     |
-| amazonpay                    |          |    ✓    |       ✓        |            |    ✓     |
-| american express *           |    ✓     |    ✓    |       ✓        |            |          |
-| applepay                     |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |
-| bancontact                   |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |
-| belfius                      |    ✓     |         |       ✓        |     ✓      |          |
-| biller                       |          |    ✓    |       ✓        |            |          |
-| billie                       |    ✓     |         |                |            |          |
-| cash-on-delivery / pay-after |          |         |       ✓        |            |    ✓     |
-| creditcard                   |    ✓     |         |       ✓        |     ✓      |    ✓     |
-| direct-debit                 |          |         |       ✓        |            |    ✓     |
-| eps                          |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |
-| giftcard                     |    ✓     |    ✓    |                |     ✓      |          |
-| giropay                      |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |
-| googlepay                    |          |    ✓    |       ✓        |            |          |
-| ideal                        |    ✓     |    ✓    |                |     ✓      |    ✓     |
-| in3                          |    ✓     |    ✓    |       ✓        |     ✓      |          |
-| kbc/cbc                      |    ✓     |         |       ✓        |     ✓      |          |
-| klarna                       |    ✓     |    ✓    |                |            |    ✓     |
-| maestro *                    |    ✓     |    ✓    |       ✓        |            |          |
-| mastercard *                 |    ✓     |    ✓    |       ✓        |            |          |
-| mbway / multibanco           |          |    ✓    |       ✓        |     ✓      |          |
-| mybank                       |    ✓     |         |       ✓        |            |          |
-| payconiq                     |          |    ✓    |                |     ✓      |          |
-| paypal                       |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |
-| paysafecard                  |    ✓     |         |       ✓        |            |          |
-| przelewy24                   |    ✓     |    ✓    |                |     ✓      |    ✓     |
-| sepa                         |    ✓     |         |                |     ✓      |    ✓     |
-| sofort                       |    ✓     |    ✓    |                |     ✓      |    ✓     |
-| trustly                      |    ✓     |    ✓    |       ✓        |            |    ✓     |
-| visa *                       |    ✓     |    ✓    |       ✓        |            |          |
-| vpay                         |          |    ✓    |       ✓        |            |          |
-| wechatpay                    |          |    ✓    |       ✓        |     ✓      |    ✓     |
+|                              | [Mollie] | [PayNL] | [MultiSafePay] | [Buckaroo] | [PayOne] | [Adyen] |
+| ---------------------------- | :------: | :-----: | :------------: | :--------: | :------: | :-----: |
+| afterpay / riverty           |          |    ✓    |       ✓        |     ✓      |          |    ✓    |
+| alipay                       |          |    ✓    |       ✓        |     ✓      |    ✓     |    ✓    |
+| amazonpay                    |          |    ✓    |       ✓        |            |    ✓     |    ✓    |
+| american express *           |    ✓     |    ✓    |       ✓        |            |          |    ✓    |
+| applepay                     |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |    ✓    |
+| bancontact                   |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |    ✓    |
+| belfius                      |    ✓     |         |       ✓        |     ✓      |          |         |
+| biller                       |          |    ✓    |       ✓        |            |          |         |
+| billie                       |    ✓     |         |                |            |          |         |
+| cash-on-delivery / pay-after |          |         |       ✓        |            |    ✓     |         |
+| creditcard                   |    ✓     |         |       ✓        |     ✓      |    ✓     |    ✓    |
+| direct-debit                 |          |         |       ✓        |            |    ✓     |         |
+| eps                          |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |    ✓    |
+| giftcard                     |    ✓     |    ✓    |                |     ✓      |          |    ✓    |
+| giropay                      |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |    ✓    |
+| googlepay                    |          |    ✓    |       ✓        |            |          |    ✓    |
+| ideal                        |    ✓     |    ✓    |                |     ✓      |    ✓     |    ✓    |
+| in3                          |    ✓     |    ✓    |       ✓        |     ✓      |          |         |
+| kbc/cbc                      |    ✓     |         |       ✓        |     ✓      |          |         |
+| klarna                       |    ✓     |    ✓    |                |            |    ✓     |    ✓    |
+| maestro *                    |    ✓     |    ✓    |       ✓        |            |          |    ✓    |
+| mastercard *                 |    ✓     |    ✓    |       ✓        |            |          |    ✓    |
+| mbway / multibanco           |          |    ✓    |       ✓        |     ✓      |          |    ✓    |
+| mybank                       |    ✓     |         |       ✓        |            |          |         |
+| payconiq                     |          |    ✓    |                |     ✓      |          |         |
+| paypal                       |    ✓     |    ✓    |       ✓        |     ✓      |    ✓     |    ✓    |
+| paysafecard                  |    ✓     |         |       ✓        |            |          |    ✓    |
+| przelewy24                   |    ✓     |    ✓    |                |     ✓      |    ✓     |         |
+| sepa                         |    ✓     |         |                |     ✓      |    ✓     |    ✓    |
+| sofort                       |    ✓     |    ✓    |                |     ✓      |    ✓     |         |
+| trustly                      |    ✓     |    ✓    |       ✓        |            |    ✓     |    ✓    |
+| visa *                       |    ✓     |    ✓    |       ✓        |            |          |    ✓    |
+| vpay                         |          |    ✓    |       ✓        |            |          |         |
+| wechatpay                    |          |    ✓    |       ✓        |     ✓      |    ✓     |         |
 
 > \*Bundled to one creditcard icon by default, can be disabled trough the [CreditCard method unbundling option](#credit-card-method-unbundling)
 
 > [!NOTE]
 > [Stripe] is also supported trough the [Adobe Marketplace](https://commercemarketplace.adobe.com/stripe-stripe-payments.html)
+
+> [!NOTE]
+> The [Adyen] credit card method shows one icon per card type in `payment/adyen_cc/cctypes`
+> (Adyen default: `AE,VI,MC,DI,ELO`). Card types without their own icon show as creditcard.
 
 > [!NOTE]
 > Any payment option with `gift` or `cadeau` in its name will also be shown as the `giftcard`
@@ -148,4 +152,5 @@ You can disable this feature through the admin option found in **Stores → Conf
 [MultiSafePay]: https://github.com/MultiSafepay/magento2
 [Buckaroo]: https://github.com/buckaroo-it/Magento2
 [PayOne]: https://github.com/PAYONE-GmbH/magento-2
+[Adyen]: https://github.com/Adyen/adyen-magento2
 [Stripe]: https://commercemarketplace.adobe.com/stripe-stripe-payments.html
